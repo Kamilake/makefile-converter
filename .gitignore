@@ -1,0 +1,34 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.vsidx
+*.vspscc
+*.sln.docstates
+
+# User-specific files
+*.userprefs
+*.userosscache
+
+# Build artifacts
+AppPackages/
+BundleArtifacts/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
